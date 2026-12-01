@@ -816,24 +816,30 @@ header {
 .stat-card .val.orange { color: var(--ov-accent2); }
 .stat-card .val.small  { font-size: calc(13px + var(--font-bump)); padding-top: 4px; }
 
-/* "Latest visible tracks": a compact two-column grid. As a single joined line
-   it grew with every visible track and stretched across the map, covering the
-   frames it describes. */
-.stat-card--next { max-width: 290px; }
+/* "Latest visible tracks": items wrap as whole units in a flex row.
+   - Each item is nowrap and can never be squeezed below its own width, so
+     items cannot overlap whatever the label length, date or font size.
+   - The width cap is in em, so it scales with the font: normally two items
+     per row, falling back to one column when labels are long or the overlay
+     is narrow, instead of stretching across the map or overflowing. */
+.stat-card--next { max-width: 100%; min-width: 0; }
 .stat-card--next .val {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, auto));
-  gap: 2px 12px;
-  justify-content: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  max-width: 26em;
   padding-top: 5px;
-  font-size: calc(11px + var(--font-bump) - 1px);
+  font-size: calc(9px + var(--font-bump) - 1px);
   line-height: 1.5;
 }
 .nx-item {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   gap: 5px;
   white-space: nowrap;
+  min-width: 11em; /* keeps short items lined up in columns */
+  max-width: 100%;
 }
 .nx-dot {
   width: 7px; height: 7px;
@@ -2539,6 +2545,15 @@ header {
   .stat-card .lbl   { font-size: 7px; letter-spacing: 0.5px; }
   .stat-card .val   { font-size: 15px; }
   .stat-card .val.small { font-size: 9px; padding-top: 2px; }
+  /* Track list gets its own full-width row under the KPI strip; squeezed
+     into an equal-width slot it had ~90px and its items spilled out. */
+  .map-stats:has(.stat-card--next) { flex-wrap: wrap; }
+  .stat-card--next {
+    flex: 1 1 100%;
+    border-right: none;
+    border-top: 1px solid var(--border2);
+  }
+  .stat-card--next .val { font-size: 10px; max-width: none; padding-top: 2px; }
 
   .drawer {
     position: absolute;
