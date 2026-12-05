@@ -1121,7 +1121,14 @@
    "uncertainty_s": 30
   },
   "NISAR|39|2026-12-01": {
+   "actual": "2026-12-01T21:25:06Z",
+   "actual_frames": [
+    "13",
+    "14"
+   ],
    "direction": "ASCENDING",
+   "dt_s": 6.88,
+   "first_dt_s": -43.71,
    "first_lead_days": 77.81,
    "first_predicted": "2026-12-01T21:25:49.712437Z",
    "first_seen": "2026-09-15T02:02:06.287990Z",
@@ -1129,13 +1136,14 @@
     "13",
     "14"
    ],
+   "frames_matched": 2,
    "from_granule": "NISAR_L1_PR_RSLC_030_039_A_013_4005_DHDH_A_20260908T212423_20260908T212501_P05023_N_F_J_001",
    "last_acq": "2026-11-19T21:25:01Z",
    "last_seen": "2026-12-01T17:47:57.748368Z",
    "missed_cycles": 0,
    "predicted": "2026-12-01T21:24:59.115684Z",
    "satellite": "NISAR",
-   "status": "pending",
+   "status": "hit",
    "track": 39,
    "uncertainty_s": 30
   },
@@ -4245,7 +4253,7 @@
  "schema": 2,
  "stale_tracks": [
   {
-   "age_days": 163.7,
+   "age_days": 165.0,
    "last": "2026-06-23T09:52:37.500000Z",
    "satellite": "S1D",
    "track_label": "A171"
@@ -4262,5 +4270,5 @@
    "withdrawn": true
   }
  ],
- "updated_at": "2026-12-04T02:18:57.578385Z"
+ "updated_at": "2026-12-05T09:30:18.149954Z"
 }
