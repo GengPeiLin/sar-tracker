@@ -4390,7 +4390,7 @@
  "schema": 2,
  "stale_tracks": [
   {
-   "age_days": 170.2,
+   "age_days": 171.3,
    "last": "2026-06-23T09:52:37.500000Z",
    "satellite": "S1D",
    "track_label": "A171"
@@ -4407,5 +4407,5 @@
    "withdrawn": true
   }
  ],
- "updated_at": "2026-12-10T15:42:24.375696Z"
+ "updated_at": "2026-12-11T16:51:36.084911Z"
 }
