@@ -63,7 +63,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(ROOT, "data", "sar_status.js")
 LOG_PATH = os.path.join(ROOT, "data", "forecast_log.json")
 REPORT_PATH = os.path.join(ROOT, "docs", "forecast-accuracy.md")
-JS_PREFIX = "window.__SAR_DATA = "
 
 # ── contract with app.js (keep in sync) ──────────────────────────────────────
 FUTURE_MODE_SATS = {

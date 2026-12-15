@@ -1073,15 +1073,34 @@ def main() -> int:
     #
     # The wrapper is what makes one file serve both: file:// loads it with a
     # <script> tag, and the web still fetch()es it, strips the assignment and
-    # parses the rest — so the streaming progress bar is unaffected. Keep the
-    # prefix in sync with unwrapSarData() in app.js.
-    compact = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-    JS_FILE.write_text(f"window.__SAR_DATA={compact};\n", encoding="utf-8")
+    # parses the rest — so the streaming progress bar is unaffected. The
+    # prefix lives in data_checks.SAR_DATA_PREFIX and must match app.js.
+    import data_checks  # imports this module, so not at the top
 
     # Recent file: last 14 days only — loaded first for fast initial display
     recent_cutoff = (now - timedelta(days=14)).strftime("%Y-%m-%d")
     recent_frames = [f for f in slim_frames if (f.get("date") or "")[:10] >= recent_cutoff]
     recent_payload = {**payload, "taiwan_frames": recent_frames, "total_frames": len(recent_frames)}
+
+    # Publication gate: nothing is written unless the export passes, so a bad
+    # fetch fails the update job before its commit and deploy, and the
+    # previously published data stays live.
+    previous = None
+    if JS_FILE.exists():
+        try:
+            previous = data_checks.read_status_file(JS_FILE)
+        except (OSError, ValueError) as exc:
+            log(f"Previous {JS_FILE.name} unreadable, skipping frame-loss check: {exc}")
+    errors = data_checks.validate_export(
+        payload, recent_payload, previous, allow_drop=data_checks.allow_frame_drop(), now=now
+    )
+    if errors:
+        for error in errors:
+            log(f"DATA CHECK FAILED: {error}")
+        log("Nothing written; the published data is unchanged.")
+        return 1
+
+    JS_FILE.write_text(data_checks.wrap_sar_data(payload), encoding="utf-8")
     RECENT_FILE.write_text(
         json.dumps(recent_payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",

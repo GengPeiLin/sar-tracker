@@ -24,6 +24,10 @@ on:
         description: 'Set true to rebuild the full metadata catalog'
         required: false
         default: 'false'
+      allow_frame_drop:
+        description: 'Set true to publish even if a mission loses more than 1% of its frames (an intended filter change)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -72,6 +76,7 @@ jobs:
           DAYS_BACK: ${{ github.event.inputs.days_back || '3' }}
           INCREMENTAL_OVERLAP_DAYS: ${{ github.event.inputs.overlap_days || '2' }}
           FORCE_FULL_REBUILD: ${{ github.event.inputs.full_rebuild || 'false' }}
+          ALLOW_FRAME_DROP: ${{ github.event.inputs.allow_frame_drop || 'false' }}
         run: python fetch_sar_data.py
 
       - name: Print summary
@@ -115,10 +120,19 @@ jobs:
             echo "changed=true" >> $GITHUB_OUTPUT
           fi
 
-  # ── Job 2: Deploy to GitHub Pages ────────────────────────────────────────
+  # ── Job 2: Check the commit that is about to be deployed ─────────────────
+  # fetch_sar_data.py already refuses to write data that fails the gate; this
+  # also covers the code, and the case where nothing new was fetched.
+  check:
+    needs: update-data
+    uses: ./.github/workflows/check.yml
+    with:
+      ref: main
+
+  # ── Job 3: Deploy to GitHub Pages ────────────────────────────────────────
   deploy-pages:
     name: Deploy to GitHub Pages
-    needs: update-data
+    needs: [update-data, check]
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
