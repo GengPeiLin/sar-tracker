@@ -6,7 +6,7 @@
    "track_label": "A142"
   }
  ],
- "last_prediction_day": "2026-12-14",
+ "last_prediction_day": "2026-12-15",
  "passes": {
   "NISAR|111|2026-09-01": {
    "actual": "2026-09-01T21:16:38Z",
@@ -299,13 +299,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_030_111_A_014_4005_DHDH_A_20260913T211640_20260913T211712_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-18T21:16:39.049958Z",
+   "predicted": "2026-12-18T21:16:39.028251Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 33
+   "uncertainty_s": 32
   },
   "NISAR|111|2026-12-30": {
    "direction": "ASCENDING",
@@ -318,13 +318,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_031_111_A_014_4005_DHDH_A_20260925T211640_20260925T211712_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-30T21:16:37.259065Z",
+   "predicted": "2026-12-30T21:16:37.078303Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 42
+   "uncertainty_s": 41
   },
   "NISAR|111|2027-01-11": {
    "direction": "ASCENDING",
@@ -337,13 +337,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_032_111_A_014_4005_DHDH_A_20261007T211640_20261007T211713_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-11T21:16:32.304430Z",
+   "predicted": "2027-01-11T21:16:31.818858Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 51
+   "uncertainty_s": 50
   },
   "NISAR|111|2027-01-23": {
    "direction": "ASCENDING",
@@ -356,13 +356,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_111_A_014_4005_DHDH_A_20261019T211640_20261019T211713_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-23T21:16:24.242207Z",
+   "predicted": "2027-01-23T21:16:23.305732Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 60
+   "uncertainty_s": 59
   },
   "NISAR|111|2027-02-04": {
    "direction": "ASCENDING",
@@ -375,13 +375,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_024_111_A_013_2005_DHDH_M_20260703T211609_20260703T211644_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-04T21:16:13.115652Z",
+   "predicted": "2027-02-04T21:16:11.585888Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 69
+   "uncertainty_s": 68
   },
   "NISAR|111|2027-02-16": {
    "direction": "ASCENDING",
@@ -394,13 +394,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_024_111_A_013_2005_DHDH_M_20260703T211609_20260703T211644_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-16T21:15:58.940959Z",
+   "predicted": "2027-02-16T21:15:56.677044Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 78
+   "uncertainty_s": 77
   },
   "NISAR|111|2027-02-28": {
    "direction": "ASCENDING",
@@ -413,13 +413,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_024_111_A_013_2005_DHDH_M_20260703T211609_20260703T211644_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-28T21:15:41.698876Z",
+   "predicted": "2027-02-28T21:15:38.562411Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 87
+   "uncertainty_s": 86
   },
   "NISAR|111|2027-03-12": {
    "direction": "ASCENDING",
@@ -432,13 +432,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_024_111_A_013_2005_DHDH_M_20260703T211609_20260703T211644_P05023_N_F_J_001",
    "last_acq": "2026-12-06T21:16:42Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-12T21:15:21.341101Z",
+   "predicted": "2027-03-12T21:15:17.196851Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 111,
-   "uncertainty_s": 96
+   "uncertainty_s": 95
   },
   "NISAR|133|2026-09-03": {
    "actual": "2026-09-03T10:30:20Z",
@@ -768,7 +768,15 @@
    "withdrawn_at": "2026-09-23T06:18:08.257770Z"
   },
   "NISAR|133|2026-12-08": {
+   "actual": "2026-12-08T10:30:22Z",
+   "actual_frames": [
+    "76",
+    "77",
+    "78"
+   ],
    "direction": "DESCENDING",
+   "dt_s": -20.91,
+   "first_dt_s": -80.93,
    "first_lead_days": 84.35,
    "first_predicted": "2026-12-08T10:31:42.928381Z",
    "first_seen": "2026-09-15T02:02:06.287990Z",
@@ -777,13 +785,14 @@
     "77",
     "78"
    ],
+   "frames_matched": 3,
    "from_granule": "NISAR_L1_PR_RSLC_029_133_D_076_4005_DHDH_A_20260903T102935_20260903T103008_P05023_N_F_J_001",
    "last_acq": "2026-11-26T10:30:38Z",
    "last_seen": "2026-12-07T10:13:19.907959Z",
    "missed_cycles": 0,
    "predicted": "2026-12-08T10:30:42.907906Z",
    "satellite": "NISAR",
-   "status": "pending",
+   "status": "hit",
    "track": 133,
    "uncertainty_s": 30
   },
@@ -817,13 +826,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_030_133_D_076_4005_DHDH_A_20260915T102935_20260915T103008_P05023_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-20T10:30:43.362004Z",
+   "predicted": "2026-12-20T10:30:43.322013Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 34
+   "uncertainty_s": 33
   },
   "NISAR|133|2027-01-01": {
    "direction": "DESCENDING",
@@ -837,13 +846,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_031_133_D_076_4005_DHDH_A_20260927T102935_20260927T103008_P05023_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-01T10:30:41.317769Z",
+   "predicted": "2027-01-01T10:30:41.086080Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 43
+   "uncertainty_s": 42
   },
   "NISAR|133|2027-01-13": {
    "direction": "DESCENDING",
@@ -857,13 +866,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_032_133_D_076_4005_DHDH_A_20261009T102936_20261009T103004_P05023_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-13T10:30:36.213364Z",
+   "predicted": "2027-01-13T10:30:35.652235Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 52
+   "uncertainty_s": 51
   },
   "NISAR|133|2027-01-25": {
    "direction": "DESCENDING",
@@ -877,13 +886,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_133_D_076_4005_DHDH_A_20261021T102936_20261021T103004_P05023_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-25T10:30:28.006325Z",
+   "predicted": "2027-01-25T10:30:26.980471Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 61
+   "uncertainty_s": 60
   },
   "NISAR|133|2027-02-06": {
    "direction": "DESCENDING",
@@ -897,13 +906,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_133_D_076_4005_DHDH_A_20261021T102936_20261021T103004_P05023_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-06T10:30:16.641139Z",
+   "predicted": "2027-02-06T10:30:15.014205Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 70
+   "uncertainty_s": 69
   },
   "NISAR|133|2027-02-18": {
    "direction": "DESCENDING",
@@ -917,13 +926,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_035_133_D_076_4005_DHDH_A_20261114T102937_20261114T103005_P05036_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-18T10:30:02.068363Z",
+   "predicted": "2027-02-18T10:29:59.703521Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 79
+   "uncertainty_s": 78
   },
   "NISAR|133|2027-03-02": {
    "direction": "DESCENDING",
@@ -937,13 +946,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_036_133_D_076_4005_DHDH_A_20261126T102938_20261126T103005_P05036_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-02T10:29:44.264761Z",
+   "predicted": "2027-03-02T10:29:41.023283Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 88
+   "uncertainty_s": 87
   },
   "NISAR|133|2027-03-14": {
    "direction": "DESCENDING",
@@ -957,12 +966,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_037_133_D_076_4005_DHDH_A_20261208T102938_20261208T103006_P05036_N_F_J_001",
    "last_acq": "2026-12-08T10:30:38Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-14T10:29:23.243541Z",
+   "predicted": "2027-03-14T10:29:18.982613Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 133,
-   "uncertainty_s": 98
+   "uncertainty_s": 97
   },
   "NISAR|39|2026-08-27": {
    "actual": "2026-08-27T21:25:04Z",
@@ -1222,14 +1232,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_031_039_A_013_4005_DHDH_A_20260920T212423_20260920T212501_P05023_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2026-12-25T21:24:58.891982Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2026-12-25T21:24:58.778261Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 38
+   "uncertainty_s": 37
   },
   "NISAR|39|2027-01-06": {
    "direction": "ASCENDING",
@@ -1241,14 +1251,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_032_039_A_013_4005_DHDH_A_20261002T212424_20261002T212501_P05023_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-06T21:24:55.247672Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-06T21:24:54.889159Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 47
+   "uncertainty_s": 46
   },
   "NISAR|39|2027-01-18": {
    "direction": "ASCENDING",
@@ -1260,14 +1270,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_039_A_013_4005_DHDH_A_20261014T212424_20261014T212501_P05023_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-18T21:24:48.471997Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-18T21:24:47.723994Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 56
+   "uncertainty_s": 55
   },
   "NISAR|39|2027-01-30": {
    "direction": "ASCENDING",
@@ -1279,14 +1289,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_039_A_013_4005_DHDH_A_20261014T212424_20261014T212501_P05023_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-30T21:24:38.616968Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-30T21:24:37.334727Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 65
+   "uncertainty_s": 64
   },
   "NISAR|39|2027-02-11": {
    "direction": "ASCENDING",
@@ -1298,14 +1308,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_034_039_A_013_4005_DHDH_A_20261026T212424_20261026T212501_P05036_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-02-11T21:24:25.711458Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-02-11T21:24:23.753320Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 74
+   "uncertainty_s": 73
   },
   "NISAR|39|2027-02-23": {
    "direction": "ASCENDING",
@@ -1317,14 +1327,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_036_039_A_013_4005_DHDH_A_20261119T212425_20261119T212502_P05036_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-02-23T21:24:09.750927Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-02-23T21:24:06.977027Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 83
+   "uncertainty_s": 82
   },
   "NISAR|39|2027-03-07": {
    "direction": "ASCENDING",
@@ -1336,14 +1346,14 @@
     "14"
    ],
    "from_granule": "NISAR_L1_PR_RSLC_037_039_A_013_4005_DHDH_A_20261201T212426_20261201T212503_P05036_N_F_J_001",
-   "last_acq": "2026-12-01T21:25:02Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-03-07T21:23:50.696753Z",
+   "last_acq": "2026-12-13T21:25:02Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-03-07T21:23:46.971285Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 39,
-   "uncertainty_s": 93
+   "uncertainty_s": 92
   },
   "NISAR|61|2026-08-29": {
    "actual": "2026-08-29T10:38:41Z",
@@ -1735,13 +1745,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_031_061_D_076_2005_DHDH_A_20260922T103751_20260922T103823_P05023_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2026-12-27T10:39:06.263651Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2026-12-27T10:39:06.128307Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 39
+   "uncertainty_s": 38
   },
   "NISAR|61|2027-01-08": {
    "direction": "DESCENDING",
@@ -1754,13 +1764,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_032_061_D_076_2005_DHDH_A_20261004T103752_20261004T103826_P05023_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-01-08T10:39:02.436766Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-01-08T10:39:02.029360Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 48
+   "uncertainty_s": 47
   },
   "NISAR|61|2027-01-20": {
    "direction": "DESCENDING",
@@ -1773,13 +1783,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_061_D_076_2005_DHDH_A_20261016T103752_20261016T103826_P05023_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-01-20T10:38:55.527593Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-01-20T10:38:54.712062Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 57
+   "uncertainty_s": 56
   },
   "NISAR|61|2027-02-01": {
    "direction": "DESCENDING",
@@ -1792,13 +1802,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_033_061_D_076_2005_DHDH_A_20261016T103752_20261016T103826_P05023_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-02-01T10:38:45.484096Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-02-01T10:38:44.123102Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 66
+   "uncertainty_s": 65
   },
   "NISAR|61|2027-02-13": {
    "direction": "DESCENDING",
@@ -1811,13 +1821,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_034_061_D_076_2005_DHDH_A_20261028T103752_20261028T103825_P05036_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-02-13T10:38:32.249538Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-02-13T10:38:30.208869Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 76
+   "uncertainty_s": 75
   },
   "NISAR|61|2027-02-25": {
    "direction": "DESCENDING",
@@ -1830,13 +1840,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_036_061_D_076_2005_DHDH_A_20261121T103753_20261121T103826_P05036_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-02-25T10:38:15.790179Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-02-25T10:38:12.931440Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 85
+   "uncertainty_s": 84
   },
   "NISAR|61|2027-03-09": {
    "direction": "DESCENDING",
@@ -1849,13 +1859,13 @@
    ],
    "from_granule": "NISAR_L1_PR_RSLC_037_061_D_076_2005_DHDH_A_20261203T103754_20261203T103826_P05036_N_F_J_001",
    "last_acq": "2026-12-03T10:38:32Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 0,
-   "predicted": "2027-03-09T10:37:56.103858Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 1,
+   "predicted": "2027-03-09T10:37:52.285191Z",
    "satellite": "NISAR",
    "status": "pending",
    "track": 61,
-   "uncertainty_s": 94
+   "uncertainty_s": 93
   },
   "S1C|105|2026-09-04": {
    "actual": "2026-09-04T21:52:05.500000Z",
@@ -2079,7 +2089,15 @@
    "uncertainty_s": 24
   },
   "S1C|105|2026-12-09": {
+   "actual": "2026-12-09T21:52:03.500000Z",
+   "actual_frames": [
+    "509",
+    "515",
+    "520"
+   ],
    "direction": "DESCENDING",
+   "dt_s": 14.14,
+   "first_dt_s": -41.19,
    "first_lead_days": 85.83,
    "first_predicted": "2026-12-09T21:52:44.692261Z",
    "first_seen": "2026-09-15T02:02:06.287990Z",
@@ -2088,13 +2106,14 @@
     "515",
     "520"
    ],
+   "frames_matched": 3,
    "from_granule": "S1C_IW_SLC__1SDV_20260904T215123_20260904T215154_009303_0127E4_6A40",
    "last_acq": "2026-11-27T21:52:16Z",
    "last_seen": "2026-12-09T13:14:22.463771Z",
    "missed_cycles": 0,
    "predicted": "2026-12-09T21:51:49.357144Z",
    "satellite": "S1C",
-   "status": "pending",
+   "status": "hit",
    "track": 105,
    "uncertainty_s": 24
   },
@@ -2110,13 +2129,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20260916T215123_20260916T215154_009478_012DA9_DFD1",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-21T21:51:49.841619Z",
+   "predicted": "2026-12-21T21:51:48.864422Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 45
+   "uncertainty_s": 41
   },
   "S1C|105|2027-01-02": {
    "direction": "DESCENDING",
@@ -2130,13 +2149,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20260928T215124_20260928T215154_009653_01336F_B71D",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-02T21:51:52.114563Z",
+   "predicted": "2027-01-02T21:51:46.359164Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 82
+   "uncertainty_s": 78
   },
   "S1C|105|2027-01-14": {
    "direction": "DESCENDING",
@@ -2150,13 +2169,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261010T215124_20261010T215154_009828_013950_6721",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-14T21:51:56.370633Z",
+   "predicted": "2027-01-14T21:51:41.854177Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 119
+   "uncertainty_s": 115
   },
   "S1C|105|2027-01-26": {
    "direction": "DESCENDING",
@@ -2170,13 +2189,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261022T215123_20261022T215154_010003_013F4D_9BAC",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-26T21:52:02.560612Z",
+   "predicted": "2027-01-26T21:51:35.300152Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 155
+   "uncertainty_s": 151
   },
   "S1C|105|2027-02-07": {
    "direction": "DESCENDING",
@@ -2190,13 +2209,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261103T215123_20261103T215154_010178_01450F_8776",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-07T21:52:10.626954Z",
+   "predicted": "2027-02-07T21:51:26.636113Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 192
+   "uncertainty_s": 188
   },
   "S1C|105|2027-02-19": {
    "direction": "DESCENDING",
@@ -2210,13 +2229,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261115T215123_20261115T215153_010353_014AE2_AA95",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-19T21:52:20.523399Z",
+   "predicted": "2027-02-19T21:51:15.809991Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 228
+   "uncertainty_s": 224
   },
   "S1C|105|2027-03-03": {
    "direction": "DESCENDING",
@@ -2230,13 +2249,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261127T215122_20261127T215153_010528_0150C1_A1E0",
    "last_acq": "2026-12-09T21:52:15Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-03T21:52:32.240277Z",
+   "predicted": "2027-03-03T21:51:02.807503Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 105,
-   "uncertainty_s": 265
+   "uncertainty_s": 261
   },
   "S1C|171|2026-08-28": {
    "actual": "2026-08-28T09:52:28.500000Z",
@@ -2556,14 +2575,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20260921T095208_20260921T095249_009544_012FE8_8583",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2026-12-26T09:52:43.053352Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2026-12-26T09:52:40.793448Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 59
+   "uncertainty_s": 55
   },
   "S1C|171|2027-01-07": {
    "direction": "ASCENDING",
@@ -2574,14 +2593,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261003T095209_20261003T095250_009719_0135BA_4A14",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-07T09:52:45.853846Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-07T09:52:37.320766Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 96
+   "uncertainty_s": 92
   },
   "S1C|171|2027-01-19": {
    "direction": "ASCENDING",
@@ -2592,14 +2611,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261015T095208_20261015T095249_009894_013BA8_2941",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-19T09:52:50.580723Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-19T09:52:31.778433Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 132
+   "uncertainty_s": 128
   },
   "S1C|171|2027-01-31": {
    "direction": "ASCENDING",
@@ -2610,14 +2629,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261027T095208_20261027T095249_010069_014196_7B73",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-01-31T09:52:57.287147Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-01-31T09:52:24.222035Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 169
+   "uncertainty_s": 165
   },
   "S1C|171|2027-02-12": {
    "direction": "ASCENDING",
@@ -2628,14 +2647,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261108T095208_20261108T095249_010244_01475C_989D",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-02-12T09:53:05.994439Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-02-12T09:52:14.682368Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 205
+   "uncertainty_s": 201
   },
   "S1C|171|2027-02-24": {
    "direction": "ASCENDING",
@@ -2646,14 +2665,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261120T095208_20261120T095248_010419_014D2D_E71F",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-02-24T09:53:16.690737Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-02-24T09:52:03.146719Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 242
+   "uncertainty_s": 238
   },
   "S1C|171|2027-03-08": {
    "direction": "ASCENDING",
@@ -2664,14 +2683,14 @@
     "74"
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261202T095207_20261202T095248_010594_015305_BF3D",
-   "last_acq": "2026-12-02T09:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
-   "missed_cycles": 1,
-   "predicted": "2027-03-08T09:53:29.328605Z",
+   "last_acq": "2026-12-14T09:52:06Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
+   "missed_cycles": 0,
+   "predicted": "2027-03-08T09:51:49.572270Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 171,
-   "uncertainty_s": 279
+   "uncertainty_s": 275
   },
   "S1C|69|2026-09-02": {
    "actual": "2026-09-02T10:00:05Z",
@@ -2982,13 +3001,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20260914T095951_20260914T100020_009442_012C7F_58C2",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-19T10:00:19.170364Z",
+   "predicted": "2026-12-19T10:00:18.715714Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 38
+   "uncertainty_s": 34
   },
   "S1C|69|2026-12-31": {
    "direction": "ASCENDING",
@@ -3000,13 +3019,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20260914T095951_20260914T100020_009442_012C7F_58C2",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-31T10:00:20.878291Z",
+   "predicted": "2026-12-31T10:00:16.480879Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 74
+   "uncertainty_s": 70
   },
   "S1C|69|2027-01-12": {
    "direction": "ASCENDING",
@@ -3018,13 +3037,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261008T095951_20261008T100021_009792_01380F_8568",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-12T10:00:24.475270Z",
+   "predicted": "2027-01-12T10:00:12.136114Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 111
+   "uncertainty_s": 107
   },
   "S1C|69|2027-01-24": {
    "direction": "ASCENDING",
@@ -3036,13 +3055,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261020T095951_20261020T100021_009967_013DFB_C437",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-24T10:00:30.019156Z",
+   "predicted": "2027-01-24T10:00:05.744658Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 147
+   "uncertainty_s": 144
   },
   "S1C|69|2027-02-05": {
    "direction": "ASCENDING",
@@ -3054,13 +3073,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261101T095950_20261101T100020_010142_0143E1_0F33",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-05T10:00:37.552969Z",
+   "predicted": "2027-02-05T09:59:57.354015Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 184
+   "uncertainty_s": 180
   },
   "S1C|69|2027-02-17": {
    "direction": "ASCENDING",
@@ -3072,13 +3091,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261113T095950_20261113T100020_010317_0149AE_FD47",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-17T10:00:47.089348Z",
+   "predicted": "2027-02-17T09:59:46.979981Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 221
+   "uncertainty_s": 217
   },
   "S1C|69|2027-03-01": {
    "direction": "ASCENDING",
@@ -3090,13 +3109,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261125T095950_20261125T100020_010492_014F8D_7B96",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-01T10:00:58.599367Z",
+   "predicted": "2027-03-01T09:59:34.597902Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 257
+   "uncertainty_s": 253
   },
   "S1C|69|2027-03-13": {
    "direction": "ASCENDING",
@@ -3108,13 +3127,13 @@
    ],
    "from_granule": "S1C_IW_SLC__1SDV_20261207T095949_20261207T100019_010667_01555D_5E5A",
    "last_acq": "2026-12-07T09:59:49Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-13T10:01:12.032189Z",
+   "predicted": "2027-03-13T09:59:20.154895Z",
    "satellite": "S1C",
    "status": "pending",
    "track": 69,
-   "uncertainty_s": 294
+   "uncertainty_s": 290
   },
   "S1D|105|2026-08-29": {
    "direction": "DESCENDING",
@@ -3295,9 +3314,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260724T215132_20260724T215213_003821_006E0F_AF85",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2026-12-15T21:52:08.843122Z",
+   "predicted": "2026-12-15T21:52:08.860719Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3314,9 +3333,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261016T215139_20261016T215210_005046_0098A1_A6FD",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2026-12-27T21:52:08.509629Z",
+   "predicted": "2026-12-27T21:52:08.571920Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3333,9 +3352,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261016T215139_20261016T215210_005046_0098A1_A6FD",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-01-08T21:52:08.353533Z",
+   "predicted": "2027-01-08T21:52:08.519731Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3352,9 +3371,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261016T215139_20261016T215210_005046_0098A1_A6FD",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-01-20T21:52:08.335975Z",
+   "predicted": "2027-01-20T21:52:08.669292Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3371,9 +3390,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260724T215132_20260724T215213_003821_006E0F_AF85",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-02-01T21:52:08.399062Z",
+   "predicted": "2027-02-01T21:52:08.964257Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3390,9 +3409,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261109T215139_20261109T215210_005396_00A4AB_9F99",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-02-13T21:52:08.489645Z",
+   "predicted": "2027-02-13T21:52:09.349933Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3409,9 +3428,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261109T215139_20261109T215210_005396_00A4AB_9F99",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-02-25T21:52:08.581148Z",
+   "predicted": "2027-02-25T21:52:09.795743Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3428,9 +3447,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261109T215139_20261109T215210_005396_00A4AB_9F99",
    "last_acq": "2026-11-09T21:52:07Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 2,
-   "predicted": "2027-03-09T21:52:08.684459Z",
+   "predicted": "2027-03-09T21:52:10.307766Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 105,
@@ -3648,9 +3667,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260913T100857_20260913T100927_004558_0087B3_3D67",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-18T10:09:25.319255Z",
+   "predicted": "2026-12-18T10:09:25.348225Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3666,9 +3685,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260913T100857_20260913T100927_004558_0087B3_3D67",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-30T10:09:24.871414Z",
+   "predicted": "2026-12-30T10:09:24.975963Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3684,9 +3703,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261007T100857_20261007T100928_004908_0093D9_FC1C",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-11T10:09:24.497095Z",
+   "predicted": "2027-01-11T10:09:24.727339Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3702,9 +3721,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261007T100857_20261007T100928_004908_0093D9_FC1C",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-23T10:09:24.254910Z",
+   "predicted": "2027-01-23T10:09:24.660945Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3720,9 +3739,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261031T100857_20261031T100927_005258_009FE6_59C8",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-04T10:09:24.187091Z",
+   "predicted": "2027-02-04T10:09:24.821915Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3738,13 +3757,13 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261112T100856_20261112T100927_005433_00A5EE_303B",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-16T10:09:24.302156Z",
+   "predicted": "2027-02-16T10:09:25.223408Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
-   "uncertainty_s": 13
+   "uncertainty_s": 12
   },
   "S1D|142|2027-02-28": {
    "direction": "ASCENDING",
@@ -3756,9 +3775,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261124T100856_20261124T100927_005608_00ABFF_A3C8",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-28T10:09:24.571395Z",
+   "predicted": "2027-02-28T10:09:25.841187Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3774,9 +3793,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261206T100855_20261206T100926_005783_00B20B_6CFB",
    "last_acq": "2026-12-06T10:08:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-12T10:09:24.940646Z",
+   "predicted": "2027-03-12T10:09:26.623560Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 142,
@@ -3867,11 +3886,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2026-12-20T09:52:54.867650Z",
+   "predicted": "2026-12-20T09:52:54.904904Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 8
@@ -3886,11 +3905,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-01-01T09:52:54.428185Z",
+   "predicted": "2027-01-01T09:52:54.549476Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 9
@@ -3905,11 +3924,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-01-13T09:52:54.071794Z",
+   "predicted": "2027-01-13T09:52:54.327018Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 10
@@ -3924,11 +3943,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-01-25T09:52:53.856008Z",
+   "predicted": "2027-01-25T09:52:54.295547Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 11
@@ -3943,11 +3962,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-02-06T09:52:53.818500Z",
+   "predicted": "2027-02-06T09:52:54.496028Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 12
@@ -3962,11 +3981,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-02-18T09:52:53.961620Z",
+   "predicted": "2027-02-18T09:52:54.935561Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 13
@@ -3981,11 +4000,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-03-02T09:52:54.251410Z",
+   "predicted": "2027-03-02T09:52:55.584447Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 13
@@ -4000,10 +4019,11 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260623T095217_20260623T095258_003362_005E89_CAB7",
    "last_acq": "2026-06-23T09:52:17Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 14,
-   "predicted": "2027-03-14T09:52:54.631537Z",
+   "predicted": "2027-03-14T09:52:56.388374Z",
    "satellite": "S1D",
-   "stale_days": 174.3,
+   "stale_days": 175.5,
    "status": "pending",
    "track": 171,
    "uncertainty_s": 14
@@ -4283,9 +4303,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20260920T100028_20260920T100059_004660_008B41_A308",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2026-12-25T10:01:23.491443Z",
+   "predicted": "2026-12-25T10:01:23.557262Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4302,9 +4322,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261002T100029_20261002T100059_004835_009159_5FC8",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-06T10:01:23.079001Z",
+   "predicted": "2027-01-06T10:01:23.249627Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4321,9 +4341,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261014T100028_20261014T100059_005010_009776_AFE4",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-18T10:01:22.776060Z",
+   "predicted": "2027-01-18T10:01:23.101212Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4340,9 +4360,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261026T100029_20261026T100059_005185_009D7F_2352",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-01-30T10:01:22.634006Z",
+   "predicted": "2027-01-30T10:01:23.165231Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4359,9 +4379,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261107T100028_20261107T100059_005360_00A378_EBFE",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-11T10:01:22.676044Z",
+   "predicted": "2027-02-11T10:01:23.469041Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4378,9 +4398,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261119T100028_20261119T100058_005535_00A97C_1690",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-02-23T10:01:22.887655Z",
+   "predicted": "2027-02-23T10:01:24.002907Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4397,9 +4417,9 @@
    ],
    "from_granule": "S1D_IW_SLC__1SDV_20261201T100027_20261201T100058_005710_00AF95_B7C4",
    "last_acq": "2026-12-13T10:00:55Z",
-   "last_seen": "2026-12-14T16:02:12.686249Z",
+   "last_seen": "2026-12-15T20:40:48.362343Z",
    "missed_cycles": 0,
-   "predicted": "2027-03-07T10:01:23.222548Z",
+   "predicted": "2027-03-07T10:01:24.723979Z",
    "satellite": "S1D",
    "status": "pending",
    "track": 69,
@@ -4488,12 +4508,13 @@
   "2026-12-10T15:42:24.375696Z",
   "2026-12-12T15:52:05.747397Z",
   "2026-12-13T14:45:36.868283Z",
-  "2026-12-14T16:02:12.686249Z"
+  "2026-12-14T16:02:12.686249Z",
+  "2026-12-15T20:40:48.362343Z"
  ],
  "schema": 2,
  "stale_tracks": [
   {
-   "age_days": 174.3,
+   "age_days": 175.5,
    "last": "2026-06-23T09:52:37.500000Z",
    "satellite": "S1D",
    "track_label": "A171"
@@ -4510,5 +4531,5 @@
    "withdrawn": true
   }
  ],
- "updated_at": "2026-12-14T16:02:12.686249Z"
+ "updated_at": "2026-12-15T20:40:48.362343Z"
 }
