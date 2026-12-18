@@ -1,0 +1,54 @@
+# Checks the site code and the published dataset. Runs on pull requests, and
+# both deploy workflows call it and wait for it, so nothing reaches Pages
+# without passing.
+#
+# Run the same checks locally with:
+#   node --check app.js
+#   python data_checks.py
+#   python -m unittest discover -s tests
+
+name: Check
+
+on:
+  pull_request:
+  workflow_call:
+    inputs:
+      ref:
+        description: 'Commit to check (default: the triggering commit)'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Syntax, data invariants, tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      # ubuntu-latest ships Node; --check parses without running.
+      - name: JavaScript parses
+        run: |
+          node --check app.js
+          node --check config.js
+
+      - name: Python compiles
+        run: python -m py_compile *.py tests/*.py
+
+      - name: Published data passes the gate
+        run: python data_checks.py
+
+      - name: Tests
+        run: python -m unittest discover -s tests -v
