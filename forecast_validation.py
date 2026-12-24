@@ -51,7 +51,9 @@ from datetime import datetime, timedelta, timezone
 
 # The official Taiwan track list lives in the fetcher. Import it rather than
 # restate it, so a track added there is accounted for here too.
-from fetch_sar_data import TAIWAN_NISAR_FRAME_SPECS, TAIWAN_S1_FRAME_SPECS
+from fetch_sar_data import (
+    TAIWAN_NISAR_FRAME_SPECS, TAIWAN_S1_FRAME_SPECS, canonical_satellite_id,
+)
 
 try:
     from sgp4.api import Satrec, jday
@@ -71,15 +73,6 @@ FUTURE_MODE_SATS = {
     "NISAR": {"norad": 65053, "drift_s_per_day": 0.76, "base_err_s": 29},
 }
 CANONICAL_PRODUCT = {"S1A": "SLC", "S1C": "SLC", "S1D": "SLC", "NISAR": "RSLC"}
-# The catalog files the same spacecraft under two names — 'S1D' from ASF and
-# 'Sentinel-1D' from Copernicus — and app.js folds them together through the
-# asf_prefix aliases before anything else looks at a frame. Reading the raw file
-# without doing the same silently drops whichever half a provider supplied,
-# which here was every recent SLC.
-SAT_ALIASES = {
-    "SENTINEL-1A": "S1A", "SENTINEL-1B": "S1B",
-    "SENTINEL-1C": "S1C", "SENTINEL-1D": "S1D",
-}
 # Order matters and mirrors KNOWN_PRODUCT_TYPES in app.js: RSLC is tested
 # before SLC, or every NISAR RSLC granule would normalise to SLC.
 KNOWN_PRODUCT_TYPES = [
@@ -180,8 +173,7 @@ def parse_iso(value):
 
 
 def frame_sat(frame):
-    raw = str(frame.get("satellite_id") or frame.get("platform") or "").upper()
-    return SAT_ALIASES.get(raw, raw)
+    return canonical_satellite_id(frame.get("satellite_id") or frame.get("platform"))
 
 
 def product_type(frame):

@@ -2988,8 +2988,18 @@ function renderMobileFeed() {
 
   const uniqueGranules = new Set(frames.map(frame => normalizeGranuleKey(frame.granule) || getFrameKey(frame))).size;
   const grouped = new Map();
+  // displayDateKey() costs an Intl format, and a wide window holds thousands of
+  // frames. Zone offsets are whole quarter-hours, so every instant in one UTC
+  // quarter-hour falls on the same display day.
+  const dayBySlot = new Map();
+  const feedDayKey = ts => {
+    const slot = Math.floor(ts / 900000);
+    if (!dayBySlot.has(slot)) dayBySlot.set(slot, displayDateKey(ts));
+    return dayBySlot.get(slot);
+  };
   for (const frame of frames) {
-    const dayKey = (frame.date || '').slice(0, 10) || 'Unknown date';
+    const ts = getFrameTimestamp(frame);
+    const dayKey = ts === null ? 'Unknown date' : feedDayKey(ts);
     const list = grouped.get(dayKey) || [];
     list.push(frame);
     grouped.set(dayKey, list);
@@ -3010,12 +3020,12 @@ function renderMobileFeed() {
     });
 
     const cards = dayFrames.slice(0, 24).map(frame => {
-      const timeLabel = frame.date ? new Date(frame.date).toLocaleTimeString(feedLocale, {
+      const timeLabel = formatDisplayTime(frame.date, {
         hour: '2-digit',
         minute: '2-digit',
         second: '2-digit',
-        hour12: false,
-      }) : '--';
+        hourCycle: 'h23',
+      });
       const sourceLabel = frame.asf_url && (frame.copernicus_url || frame.download_url)
         ? 'ASF + Copernicus'
         : (frame.copernicus_url || frame.download_url)

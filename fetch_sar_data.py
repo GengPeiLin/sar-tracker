@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -196,6 +197,19 @@ def _empty_catalog() -> dict:
     }
 
 
+def canonical_satellite_id(value) -> str:
+    """One id per spacecraft: ASF says "Sentinel-1A" where Copernicus says "S1A".
+
+    Unrecognised names are returned unchanged; the publication gate rejects
+    them. `platform` keeps the provider's own spelling.
+    """
+    text = str(value or "").strip()
+    match = re.fullmatch(r"(?:SENTINEL-?1|S1)([A-Z])", text.upper())
+    if match:
+        return f"S1{match.group(1)}"
+    return "NISAR" if text.upper() == "NISAR" else text
+
+
 def mission_of(frame: dict) -> str:
     """Which mission a catalog record belongs to."""
     return "nisar" if is_nisar_frame(frame) else "sentinel1"
@@ -204,10 +218,13 @@ def mission_of(frame: dict) -> str:
 def refresh_derived_fields(frames: list[dict]) -> list[dict]:
     """Recompute fields derived from stored metadata.
 
-    Lets fixes to infer_product_type/track_label reach records that are already
-    in a catalog, without refetching them from the API.
+    Lets fixes to infer_product_type/track_label/canonical_satellite_id reach
+    records that are already in a catalog, without refetching them from the API.
     """
     for frame in frames:
+        frame["satellite_id"] = canonical_satellite_id(
+            frame.get("satellite_id") or frame.get("platform")
+        )
         if frame.get("product_type") in (None, "", "UNKNOWN"):
             frame["product_type"] = infer_product_type(
                 frame.get("processing_level"), frame.get("granule")
@@ -531,7 +548,7 @@ def process_asf_feature(feature: dict) -> dict:
         "copernicus_url": "",
         "browse_url": (props.get("browse") or [None])[0] if isinstance(props.get("browse"), list) else props.get("browse", ""),
         "file_size_mb": round(float(props.get("sizeMB") or 0), 1),
-        "satellite_id": platform,
+        "satellite_id": canonical_satellite_id(platform),
         "track_label": track_label(platform, direction, path_number),
     }
 
@@ -597,7 +614,7 @@ def process_nisar_feature(feature: dict) -> dict:
         "copernicus_url": "",
         "browse_url": (props.get("browse") or [None])[0] if isinstance(props.get("browse"), list) else props.get("browse", ""),
         "file_size_mb": _nisar_size_mb(props),
-        "satellite_id": platform,
+        "satellite_id": canonical_satellite_id(platform),
         "track_label": track_label(platform, direction, path_number),
         # ── NISAR-specific metadata ──────────────────────────────────────
         "frame_coverage": props.get("frameCoverage", ""),
@@ -731,7 +748,7 @@ def _process_copernicus_item(item: dict) -> dict:
         "copernicus_url": download_url,
         "browse_url": "",
         "file_size_mb": round((item.get("ContentLength") or 0) / 1_000_000, 1),
-        "satellite_id": platform,
+        "satellite_id": canonical_satellite_id(platform),
         "track_label": track_label(platform, direction, path_number),
     }
 
@@ -789,9 +806,12 @@ def scene_key(frame: dict) -> str:
 
 
 def slot_template_key(frame: dict) -> str:
+    # Keyed on the provider's spelling, not satellite_id, to keep ASF and
+    # Copernicus apart: the backfill guesses a frame number from a scene's
+    # position in its pass, and across providers those positions don't line up.
     return "|".join(
         [
-            str(frame.get("satellite_id") or frame.get("platform") or ""),
+            str(frame.get("platform") or frame.get("satellite_id") or ""),
             str(frame.get("direction") or ""),
             str(frame.get("path_number") or ""),
             str(frame.get("product_type") or ""),
@@ -999,7 +1019,7 @@ def main() -> int:
     satellite_summary: dict[str, int] = {}
     for frame in all_frames:
         track_summary[frame["track_label"]] = track_summary.get(frame["track_label"], 0) + 1
-        satellite_summary[frame["platform"]] = satellite_summary.get(frame["platform"], 0) + 1
+        satellite_summary[frame["satellite_id"]] = satellite_summary.get(frame["satellite_id"], 0) + 1
 
     # Strip fields unused by the frontend and round footprint coordinates
     # to reduce JSON payload size (~30% smaller).

@@ -88,6 +88,11 @@ class GateTests(unittest.TestCase):
         payload["taiwan_frames"][0]["satellite_id"] = ""
         self.assertRejected(payload, "no satellite_id")
 
+    def test_unknown_satellite(self):
+        payload = self.payload()
+        payload["taiwan_frames"][0]["satellite_id"] = "Sentinel 1 A"
+        self.assertRejected(payload, "unknown satellite_id")
+
     def test_bad_date(self):
         payload = self.payload()
         payload["taiwan_frames"][0]["date"] = "yesterday"
@@ -121,6 +126,14 @@ class GateTests(unittest.TestCase):
     def test_s1_without_footprint_is_kept(self):
         payload = self.payload()
         self.first(payload, "sentinel1").pop("fp", None)
+        self.assertEqual(data_checks.validate_export(payload), [])
+
+    def test_s1_with_null_footprint_is_kept(self):
+        # What the export holds when a provider sends no geometry at all.
+        payload = self.payload()
+        frame = self.first(payload, "sentinel1")
+        frame.pop("fp", None)
+        frame["footprint"] = None
         self.assertEqual(data_checks.validate_export(payload), [])
 
     def test_nisar_off_allowlist(self):
