@@ -38,6 +38,8 @@ DATA_DIR = Path(__file__).parent / "data"
 STATUS_FILE = DATA_DIR / "sar_status.js"
 RECENT_FILE = DATA_DIR / "sar_recent.json"
 
+SATELLITE_ID = re.compile(r"S1[A-Z]|NISAR")
+
 # Stop listing after this many per-frame failures of one kind; the count is
 # still reported.
 _MAX_EXAMPLES = 5
@@ -87,7 +89,9 @@ def _slim_centroid(fp: list) -> tuple[float, float]:
 
 
 def _footprint_error(frame: dict) -> str | None:
-    if "footprint" in frame:
+    # A null footprint is a scene the provider sent without one: kept on
+    # purpose, see is_taiwan_s1_frame.
+    if frame.get("footprint") is not None:
         # _slim_frame converts every Polygon to "fp". A leftover "footprint"
         # was not a Polygon, so the map cannot draw it and the Taiwan check
         # never saw it.
@@ -140,6 +144,10 @@ def _frame_errors(frames: list, now: datetime) -> list[str]:
         seen.add(granule)
         if not frame.get("satellite_id"):
             add("frame has no satellite_id", granule)
+        # Canonicalised first, so data published before ids were normalised at
+        # ingest still passes; a name nobody has mapped does not.
+        elif not SATELLITE_ID.fullmatch(fetch.canonical_satellite_id(frame["satellite_id"])):
+            add(f"unknown satellite_id {frame['satellite_id']!r}", granule)
         date = _parse_date(frame.get("date"))
         if date is None:
             add("date missing or not ISO 8601", granule)
