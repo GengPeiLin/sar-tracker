@@ -156,12 +156,23 @@ def log(message: str) -> None:
     print(f"[{datetime.now().strftime('%H:%M:%S')}] {message}", flush=True)
 
 
-def http_json(url: str, timeout: int = 60, retries: int = 4, backoff_factor: float = 2.0) -> dict | None:
+def http_json(url: str, results_key: str, timeout: int = 60, retries: int = 4,
+              backoff_factor: float = 2.0) -> dict:
+    """GET a search result, which must hold a list under `results_key`.
+
+    Both providers answer an empty search with an empty list, so a reply with
+    no list is an error page sent with status 200. Reading it as "no scenes"
+    would advance the fetch watermark past scenes that were never fetched, so
+    it is retried and then raised like any other failed request.
+    """
     request = urllib.request.Request(url, headers={"User-Agent": "sar-tracker/3.0"})
     for attempt in range(1, retries + 1):
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
-                return json.loads(response.read().decode("utf-8"))
+                payload = json.loads(response.read().decode("utf-8"))
+            if not isinstance(payload, dict) or not isinstance(payload.get(results_key), list):
+                raise ValueError(f"reply has no {results_key!r} list: {str(payload)[:200]}")
+            return payload
         except Exception as exc:
             if isinstance(exc, urllib.error.HTTPError):
                 log(f"HTTP Error {exc.code} on attempt {attempt}/{retries}: {exc.reason or ''} for {url[:120]}")
@@ -174,7 +185,7 @@ def http_json(url: str, timeout: int = 60, retries: int = 4, backoff_factor: flo
             sleep_time = backoff_factor ** attempt
             log(f"Waiting {sleep_time}s before retrying...")
             time.sleep(sleep_time)
-    return None
+    raise ValueError(f"retries must be at least 1, got {retries}")
 
 
 def chunk_range(start: datetime, end: datetime, days: int) -> list[tuple[datetime, datetime]]:
@@ -477,8 +488,7 @@ def asf_search(
     if extra_params:
         params.update(extra_params)
     url = "https://api.daac.asf.alaska.edu/services/search/param?" + urllib.parse.urlencode(params)
-    payload = http_json(url, timeout=120, retries=retries)
-    return payload.get("features", []) if payload and "features" in payload else []
+    return http_json(url, "features", timeout=120, retries=retries)["features"]
 
 
 def asf_search_windowed(
@@ -770,18 +780,9 @@ def fetch_copernicus_frames(start: datetime, end: datetime, bootstrap: bool) -> 
             "$expand": "Attributes",
         }
         url = "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?" + urllib.parse.urlencode(params)
-        payload = http_json(url, timeout=90)
-        if not payload or "value" not in payload:
-            continue
-
-        next_url: str | None = None
-        for item in payload["value"]:
-            frames.append(_process_copernicus_item(item))
-        next_url = payload.get("@odata.nextLink")
+        next_url: str | None = url
         while next_url:
-            payload = http_json(next_url, timeout=90)
-            if not payload or "value" not in payload:
-                break
+            payload = http_json(next_url, "value", timeout=90)
             for item in payload["value"]:
                 frames.append(_process_copernicus_item(item))
             next_url = payload.get("@odata.nextLink")
@@ -944,8 +945,13 @@ def mission_window(mission: str, catalog: dict, bootstrap: bool, now: datetime) 
     return max(watermark - timedelta(days=INCREMENTAL_OVERLAP_DAYS), earliest)
 
 
-def run_mission(mission: str, now: datetime) -> list[dict]:
-    """Fetch, merge and persist a single mission's catalog. Returns its frames."""
+def run_mission(mission: str, now: datetime) -> dict:
+    """Fetch and merge a single mission. Returns its new catalog, not yet saved.
+
+    main() saves it once the export has passed the publication gate. Saving it
+    here would keep a rejected scene in the catalog, and it would then fail
+    every later run too.
+    """
     config = MISSIONS[mission]
     catalog = load_mission_catalog(mission, force_empty=FORCE_FULL_REBUILD)
     bootstrap = FORCE_FULL_REBUILD or not catalog.get("bootstrap_completed")
@@ -969,22 +975,18 @@ def run_mission(mission: str, now: datetime) -> list[dict]:
     if before != len(frames):
         log(f"[{config['label']}] dropped {before - len(frames)} frames outside Taiwan")
 
-    save_mission_catalog(
-        mission,
-        {
-            "version": __version__,
-            "mission": mission,
-            "updated_at": now.strftime("%Y-%m-%d %H:%M UTC"),
-            "last_successful_fetch": now.isoformat(),
-            "bootstrap_completed": True,
-            "bootstrap_started_at": catalog.get("bootstrap_started_at")
-            or (start.isoformat() if bootstrap else None),
-            "incremental_overlap_days": INCREMENTAL_OVERLAP_DAYS,
-            "frames": frames,
-        },
-    )
-    log(f"[{config['label']}] catalog now holds {len(frames)} frames")
-    return frames
+    log(f"[{config['label']}] {len(frames)} frames after merge")
+    return {
+        "version": __version__,
+        "mission": mission,
+        "updated_at": now.strftime("%Y-%m-%d %H:%M UTC"),
+        "last_successful_fetch": now.isoformat(),
+        "bootstrap_completed": True,
+        "bootstrap_started_at": catalog.get("bootstrap_started_at")
+        or (start.isoformat() if bootstrap else None),
+        "incremental_overlap_days": INCREMENTAL_OVERLAP_DAYS,
+        "frames": frames,
+    }
 
 
 def main() -> int:
@@ -1002,9 +1004,11 @@ def main() -> int:
         log(f"Scoped rebuild: {MISSIONS[scope]['label']} only")
 
     all_frames: list[dict] = []
+    new_catalogs: dict[str, dict] = {}
     for mission in MISSIONS:
         if mission in selected:
-            all_frames.extend(run_mission(mission, now))
+            new_catalogs[mission] = run_mission(mission, now)
+            all_frames.extend(new_catalogs[mission]["frames"])
         else:
             stored = load_mission_catalog(mission).get("frames", [])
             log(f"[{MISSIONS[mission]['label']}] reusing {len(stored)} stored frames")
@@ -1139,6 +1143,11 @@ def main() -> int:
             write_meta4(subset, target, source)
             log(f"Wrote {target.relative_to(OUTPUT_DIR)} "
                 f"({len([f for f in subset if (f.get('asf_url') if source == 'ASF' else f.get('download_url'))])} scenes)")
+
+    # Last, so a run that stops anywhere above leaves the watermark where it
+    # was and the next run fetches the same window again.
+    for mission, catalog in new_catalogs.items():
+        save_mission_catalog(mission, catalog)
 
     log(f"Wrote {JS_FILE.name} ({len(slim_frames)} frames), "
         f"{RECENT_FILE.name} ({len(recent_frames)} recent)")

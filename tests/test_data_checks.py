@@ -12,6 +12,7 @@ import json
 import re
 import sys
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,6 +104,20 @@ class GateTests(unittest.TestCase):
         payload["taiwan_frames"][0]["date"] = "2999-01-01T00:00:00Z"
         self.assertRejected(payload, "in the future")
 
+    def test_date_tolerance_is_one_day(self):
+        now = datetime.now(timezone.utc)
+        for hours, ok in ((23, True), (25, False)):
+            payload = self.payload()
+            payload["taiwan_frames"][0]["date"] = (now + timedelta(hours=hours)).isoformat()
+            errors = data_checks.validate_export(payload, now=now)
+            self.assertEqual(errors == [], ok, errors)
+
+    def test_missing_granule(self):
+        for value in (None, "", 7):
+            payload = self.payload()
+            payload["taiwan_frames"][0]["granule"] = value
+            self.assertRejected(payload, "no granule name")
+
     # ── footprints and geography ─────────────────────────────────────────
     def test_unnormalised_multipolygon(self):
         payload = self.payload()
@@ -113,8 +128,10 @@ class GateTests(unittest.TestCase):
 
     def test_malformed_fp(self):
         payload = self.payload()
-        payload["taiwan_frames"][0]["fp"] = [121.0, 23.0, 122.0]
-        self.assertRejected(payload, "flat [lon, lat")
+        # An odd count, and a line of two points.
+        for fp in ([121.0, 23.0, 122.0], [121.0, 23.0, 122.0, 24.0]):
+            payload["taiwan_frames"][0]["fp"] = fp
+            self.assertRejected(payload, "flat [lon, lat")
 
     def test_s1_scene_elsewhere(self):
         # The leak the longitude bound exists for: a T42 scene over Pakistan.
@@ -122,6 +139,13 @@ class GateTests(unittest.TestCase):
         frame = self.first(payload, "sentinel1")
         frame["fp"] = [66.0, 23.0, 68.0, 23.0, 68.0, 24.5, 66.0, 24.5]
         self.assertRejected(payload, "outside the Taiwan bounds")
+
+    def test_s1_scene_at_the_wrong_latitude(self):
+        payload = self.payload()
+        frame = self.first(payload, "sentinel1")
+        for south in (10.0, 35.0):
+            frame["fp"] = [120.0, south, 122.0, south, 122.0, south + 1, 120.0, south + 1]
+            self.assertRejected(payload, "outside the Taiwan bounds")
 
     def test_s1_without_footprint_is_kept(self):
         payload = self.payload()
@@ -149,6 +173,11 @@ class GateTests(unittest.TestCase):
         recent = {"taiwan_frames": [stray], "total_frames": 1}
         self.assertRejected(payload, "not in the full history", recent=recent)
 
+    def test_recent_total_mismatch(self):
+        payload = self.payload()
+        recent = {"taiwan_frames": payload["taiwan_frames"][:1], "total_frames": 2}
+        self.assertRejected(payload, "recent: total_frames", recent=recent)
+
     # ── lost frames ──────────────────────────────────────────────────────
     def drop_nisar(self, keep):
         previous = self.payload()
@@ -163,6 +192,15 @@ class GateTests(unittest.TestCase):
     def test_lost_mission(self):
         payload, previous = self.drop_nisar(0)
         self.assertRejected(payload, "nisar: 50 -> 0", previous=previous)
+
+    def test_loss_limit_is_one_percent(self):
+        previous = self.payload()   # 200 Sentinel-1 frames
+        for lost, ok in ((2, True), (3, False)):
+            payload = self.payload()
+            payload["taiwan_frames"] = payload["taiwan_frames"][lost:]
+            payload["total_frames"] -= lost
+            errors = data_checks.validate_export(payload, previous=previous)
+            self.assertEqual(errors == [], ok, errors)
 
     def test_lost_frames_allowed_when_intended(self):
         payload, previous = self.drop_nisar(0)
