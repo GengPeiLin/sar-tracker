@@ -5422,15 +5422,17 @@ function renderStatsChart() {
 
 // ── Controls ────────────────────────────────────────────────────────────────
 
+// The last three months, ending today in the display zone.
+function defaultCustomChartRange(nowMs) {
+  const chartEnd = displayDateKey(nowMs);
+  const [y, m, d] = chartEnd.split('-').map(Number);
+  const chartStart = new Date(Date.UTC(y, m - 1 - 3, d)).toISOString().slice(0, 10);
+  return { chartStart, chartEnd };
+}
 function statsSetPreset(p) {
   statsState.chartPreset = p;
   if (p === 'custom' && !statsState.chartStart) {
-    const now = new Date();
-    const e = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    const s = new Date(e);
-    s.setMonth(s.getMonth() - 3);
-    statsState.chartEnd   = e.toISOString().slice(0, 10);
-    statsState.chartStart = s.toISOString().slice(0, 10);
+    Object.assign(statsState, defaultCustomChartRange(Date.now()));
   }
   renderStatsPanel();
 }
