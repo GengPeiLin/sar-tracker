@@ -2741,20 +2741,27 @@
    "uncertainty_s": 25
   },
   "S1C|171|2026-12-26": {
+   "actual": "2026-12-26T09:52:26.500000Z",
+   "actual_frames": [
+    "74"
+   ],
    "direction": "ASCENDING",
+   "dt_s": -15.19,
+   "first_dt_s": 54.74,
    "first_lead_days": 89.11,
    "first_predicted": "2026-12-26T09:51:31.755323Z",
    "first_seen": "2026-09-28T07:17:16.484056Z",
    "frames": [
     "74"
    ],
+   "frames_matched": 1,
    "from_granule": "S1C_IW_SLC__1SDV_20260921T095208_20260921T095249_009544_012FE8_8583",
    "last_acq": "2026-12-14T09:52:06Z",
    "last_seen": "2026-12-26T07:36:14.604885Z",
    "missed_cycles": 0,
    "predicted": "2026-12-26T09:52:41.690470Z",
    "satellite": "S1C",
-   "status": "pending",
+   "status": "hit",
    "track": 171,
    "uncertainty_s": 23
   },
@@ -4851,7 +4858,7 @@
  "schema": 2,
  "stale_tracks": [
   {
-   "age_days": 190.9,
+   "age_days": 192.0,
    "last": "2026-06-23T09:52:37.500000Z",
    "satellite": "S1D",
    "track_label": "A171"
@@ -4868,5 +4875,5 @@
    "withdrawn": true
   }
  ],
- "updated_at": "2026-12-31T08:17:27.003244Z"
+ "updated_at": "2027-01-01T08:43:41.757469Z"
 }
